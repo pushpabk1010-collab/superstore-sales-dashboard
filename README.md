@@ -1,5 +1,5 @@
 # 📊 Superstore Sales Dashboard
-
+![Dashboard Preview](Images/dashboard.png)
 ## Overview
 
 This project is an interactive Sales Dashboard built using Microsoft Power BI using the Sample Superstore dataset.
